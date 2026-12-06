@@ -244,6 +244,53 @@ nav a:hover {
 }
 
 
+/* Lecteur PDF intégré (tableau de synthèse) */
+.pdf-card {
+    background: rgba(255,255,255,.5);
+    border: 1px solid rgba(0,0,0,0.08);
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,.1);
+    margin: 25px auto;
+}
+
+.pdf-viewer {
+    display: block;
+    width: 100%;
+    height: 850px;
+    border: none;
+    border-radius: 10px;
+    background: #f3f3f3;
+}
+
+.pdf-card h3 {
+    margin-top: 15px;
+    color: #1c3ac2;
+}
+
+.pdf-btn {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 10px 20px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #234bfd, #0d71e3);
+    color: white;
+    text-decoration: none;
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    box-shadow: 0 6px 16px rgba(35, 75, 253, 0.25);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+}
+
+.pdf-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 22px rgba(35, 75, 253, 0.35);
+    filter: brightness(1.08);
+}
+
+
 /* ==========================================================================
    8. PIED DE PAGE
    ========================================================================== */
@@ -280,5 +327,9 @@ nav a:hover {
     .image-card img {
         width: 100%;
         height: auto;
+    }
+
+    .pdf-viewer {
+        height: 500px;
     }
 }
