@@ -1,0 +1,324 @@
+/* ==========================================================================
+   1. RESET & BASE
+   ========================================================================== */
+
+* {
+    margin: 0;
+    padding: 3px;
+    box-sizing: border-box;
+    font-family: "Inter", 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #234bfd 0%, #f5fffe 100%);
+    background-attachment: fixed;
+    color: #1a1919;
+    font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+
+/* ==========================================================================
+   2. TYPOGRAPHIE
+   ========================================================================== */
+
+h1, h2, h3 {
+    font-family: "Poppins", 'Segoe UI', sans-serif;
+    letter-spacing: -0.02em;
+}
+
+h1 {
+    font-weight: 700;
+}
+
+h2 {
+    font-weight: 600;
+    text-decoration: none;
+    margin-bottom: 15px;
+    margin-top: 25px;
+}
+
+h3 {
+    font-weight: 500;
+}
+
+p {
+    line-height: 1.8;
+    color: #2b2b2b;
+}
+
+
+/* ==========================================================================
+   3. EN-TÊTE (LOGO + MENU)
+   ========================================================================== */
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    padding: 25px;
+    border-radius: 10px 10px 20px 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    width: 120px;
+    border-radius: 15px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    justify-content: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    padding: 8px 12px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: rgba(255, 255, 255, 0.175);
+    color: #3b5bdbd0;
+}
+
+.linkedin-btn {
+    display: inline-block;
+    padding: 14px 24px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #0d71e3, #216481);
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+    box-shadow: 0 10px 25px rgba(10, 102, 194, 0.25);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+}
+
+.linkedin-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 30px rgba(10, 102, 194, 0.35);
+    filter: brightness(1.05);
+}
+
+
+/* ==========================================================================
+   4. SÉPARATEURS
+   ========================================================================== */
+
+.divider {
+    height: 1px;
+    width: 60%;
+    margin: 25px auto;
+    background: rgba(255, 255, 255, 0.5);
+    border: none;
+}
+
+
+/* ==========================================================================
+   5. CONTENU PRINCIPAL (CARTE BLANCHE)
+   ========================================================================== */
+
+.page-content {
+    background-color: #ffffff;
+    border-radius: 15px;
+    padding: 40px;
+    margin: 20px auto;
+    max-width: 900px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.kicker {
+    font-family: "Poppins", sans-serif;
+    color: #234bfd;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.page-content ul {
+    margin: 10px 0 20px 25px;
+    line-height: 1.8;
+    color: #2b2b2b;
+}
+
+
+/* ==========================================================================
+   6. TIMELINE (DIPLÔMES / EXPÉRIENCES)
+   ========================================================================== */
+
+.timeline {
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.timeline-item {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    padding: 20px 25px;
+    padding-left: 30px;
+    background: rgba(35, 75, 253, 0.05);
+    border-left: 4px solid #234bfd;
+    border-radius: 10px;
+    transition: .3s;
+}
+
+.timeline-item:hover {
+    transform: translateX(5px);
+    background: rgba(35, 75, 253, 0.09);
+}
+
+.timeline-item h3 {
+    color: #1c3ac2;
+    font-size: 19px;
+}
+
+.timeline-date {
+    display: inline-block;
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    color: #216481;
+    background: rgba(33, 100, 129, 0.1);
+    padding: 4px 12px;
+    border-radius: 999px;
+    margin-bottom: 8px;
+}
+
+.timeline-place {
+    font-weight: 600;
+    margin-top: 5px;
+    color: #333;
+}
+
+.timeline-item p {
+    margin-top: 8px;
+}
+
+.timeline-content {
+    flex: 1;
+}
+
+
+/* ==========================================================================
+   6 bis. BOUTON DOCUMENTATION PDF
+   ========================================================================== */
+
+.pdf-btn {
+    flex-shrink: 0;
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #234bfd, #0d71e3);
+    color: white;
+    text-decoration: none;
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+    box-shadow: 0 6px 16px rgba(35, 75, 253, 0.25);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+}
+
+.pdf-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 22px rgba(35, 75, 253, 0.35);
+    filter: brightness(1.08);
+}
+
+
+/* ==========================================================================
+   7. CARTE IMAGE (E5)
+   ========================================================================== */
+
+.image-card {
+    background: rgba(255,255,255,.5);
+    border: 1px solid rgba(0,0,0,0.08);
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,.1);
+    margin: 25px auto;
+    max-width: 780px;
+}
+
+.image-card img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.image-card h3 {
+    margin-top: 15px;
+    color: #1c3ac2;
+}
+
+
+/* ==========================================================================
+   8. PIED DE PAGE
+   ========================================================================== */
+
+.footer {
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* ==========================================================================
+   9. RESPONSIVE (MOBILE / TABLETTE)
+   ========================================================================== */
+
+@media(max-width:768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    h1, h2, h3 {
+        margin-left: 10px;
+    }
+
+    .page-content {
+        padding: 25px;
+    }
+
+    .timeline-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .image-card img {
+        width: 100%;
+        height: auto;
+    }
+}

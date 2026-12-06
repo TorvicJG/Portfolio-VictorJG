@@ -1,0 +1,275 @@
+/* ==========================================================================
+   1. RESET & BASE
+   ========================================================================== */
+
+* {
+    margin: 0;
+    padding: 3px;
+    box-sizing: border-box;
+    font-family: "Inter", 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #234bfd 0%, #f5fffe 100%);
+    background-attachment: fixed;
+    color: #1a1919;
+    font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+
+/* ==========================================================================
+   2. TYPOGRAPHIE
+   ========================================================================== */
+
+h1, h2, h3 {
+    font-family: "Poppins", 'Segoe UI', sans-serif;
+    letter-spacing: -0.02em;
+}
+
+h1 {
+    font-weight: 700;
+}
+
+h2 {
+    font-weight: 600;
+}
+
+h3 {
+    font-weight: 500;
+    color: #234bfd;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-size: 16px;
+}
+
+
+/* ==========================================================================
+   3. EN-TÊTE (LOGO + MENU)
+   ========================================================================== */
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    padding: 25px;
+    border-radius: 10px 10px 20px 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.logo {
+    width: 120px;
+    border-radius: 15px;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    justify-content: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    padding: 8px 12px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: rgba(255, 255, 255, 0.175);
+    color: #3b5bdbd0;
+}
+
+.linkedin-btn {
+    display: inline-block;
+    padding: 14px 24px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #0d71e3, #216481);
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+    box-shadow: 0 10px 25px rgba(10, 102, 194, 0.25);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+}
+
+.linkedin-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 30px rgba(10, 102, 194, 0.35);
+    filter: brightness(1.05);
+}
+
+
+/* ==========================================================================
+   4. SECTION CONTACT
+   ========================================================================== */
+
+.home {
+    background-color: #ffffff;
+    border-radius: 15px;
+    padding: 40px;
+    margin: 20px auto;
+    max-width: 1000px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.contact-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    align-items: flex-start;
+    margin-top: 30px;
+}
+
+/* Bloc texte */
+.left-text {
+    flex: 1 1 350px;
+}
+
+.left-text h2 {
+    font-size: 34px;
+    line-height: 1.2;
+}
+
+.left-text p {
+    margin-top: 15px;
+    line-height: 1.8;
+    color: #444;
+}
+
+.contact-infos {
+    margin-top: 25px;
+}
+
+.contact-infos p {
+    margin: 8px 0;
+    font-weight: 500;
+}
+
+
+/* ==========================================================================
+   5. FORMULAIRE DE CONTACT
+   ========================================================================== */
+
+.right-form {
+    flex: 1 1 350px;
+    background: rgba(35, 75, 253, 0.06);
+    border-radius: 15px;
+    padding: 30px;
+}
+
+.right-form form {
+    display: flex;
+    flex-direction: column;
+}
+
+.right-form label {
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-size: 14px;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.right-form input,
+.right-form textarea {
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid rgba(0,0,0,0.15);
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    resize: none;
+    transition: .3s;
+}
+
+.right-form input:focus,
+.right-form textarea:focus {
+    outline: none;
+    border-color: #234bfd;
+    box-shadow: 0 0 0 3px rgba(35, 75, 253, 0.15);
+}
+
+.right-form .btn {
+    margin-top: 25px;
+    align-self: flex-start;
+    background: #234bfd;
+    color: white;
+}
+
+.right-form .btn:hover {
+    background: #1a38c9;
+    transform: translateY(-3px);
+}
+
+
+/* ==========================================================================
+   6. BOUTONS GÉNÉRIQUES
+   ========================================================================== */
+
+.btn {
+    display: inline-block;
+    margin: 10px;
+    padding: 12px 24px;
+    background: white;
+    color: #1c3ac2;
+    text-decoration: none;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+
+/* ==========================================================================
+   7. PIED DE PAGE
+   ========================================================================== */
+
+.footer {
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* ==========================================================================
+   8. RESPONSIVE (MOBILE / TABLETTE)
+   ========================================================================== */
+
+@media(max-width:768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .contact-grid {
+        flex-direction: column;
+    }
+
+    h1, h2, h3 {
+        margin-left: 20px !important;
+    }
+}
