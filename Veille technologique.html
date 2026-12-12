@@ -11,6 +11,8 @@
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="Veille technologique.css">
     </head>
+
+<body>
     
     <!-- Logo de la Madone + Menu -->
 <header>
@@ -22,27 +24,27 @@
         <h1 style="margin:0;">PORTFOLIO</h1>
     </div>
 
-<nav>
-    <a href="index.html"><b>Accueil</b></a>
-    <a href="Diplômes.html"><b>Certifications</b></a>
-    <a href="Expériences.html"><b>Parcours & Compétences</b></a>
-    <a href="Projet.html"><b>Projet</b></a>
-    <a href="Epreuve E5.html"><b>Epreuve E5</b></a>
-    <a href="Veille technologique.html"><b>Veille</b></a>
-    <a href="https://www.linkedin.com/in/vjgs/" class="linkedin-btn" target="_blank" rel="noopener noreferrer"> LinkedIn </a>
+    <nav>
+        <a href="index.html"><b>Accueil</b></a>
+        <a href="Diplômes.html"><b>Certifications</b></a>
+        <a href="Expériences.html"><b>Parcours & Compétences</b></a>
+        <a href="Projet.html"><b>Projet</b></a>
+        <a href="Epreuve E5.html"><b>Epreuve E5</b></a>
+        <a href="Veille technologique.html"><b>Veille</b></a>
+        <a href="Contact.html"><b>Contact</b></a>
+        <a href="https://www.linkedin.com/in/vjgs/" class="linkedin-btn" target="_blank" rel="noopener noreferrer"> LinkedIn </a>
     </nav>
 </header>
 
 
 <!-- Milieu  -->
  <main>
-  <body>
     <section class="home">
       <hr color="green" />
       <div class="left-text">
         <h1><u><p align="left">La sécurité du Cloud Computing</p></u></h1>
       <h2><u><p align="left">A/ Introduction :</p></u></h2>
-      <p align="left">J'ai choisi cette thématique car le Cloud Computing est une technologie en plein émergence. De plus, cela touche à notre formation en BTS SIO en spécialité SISR dans lequel on va s'intéresser à la cybersécurité.  </p></body>
+      <p align="left">J'ai choisi cette thématique car le Cloud Computing est une technologie en plein émergence. De plus, cela touche à notre formation en BTS SIO en spécialité SISR dans lequel on va s'intéresser à la cybersécurité.  </p>
       <p align="left">Le cloud est de plus en plus utilisé pour héberger des applications, stocker des données et déployer des infrastructures, aussi bien dans les grandes organisations que dans les PME.</p>
       <p align="left">Cependant, cette migration vers des environnements distants soulève de nombreux risques de sécurité, comme la perte de données, les intrusions ou le non-respect du RGPD.</p>
       <p align="left">Pour cela, je m’intéresse particulièrement à la gestion et à la sécurisation des infrastructures réseau et système.
@@ -60,18 +62,149 @@
       <h2><u><p align="left">D/ Conclusion :</p></u></h2>
       <p align="left">En conclusion, la sécurité du Cloud Computing est un enjeu majeur pour les entreprises qui souhaitent tirer parti de cette technologie. Il est essentiel de mettre en place des mesures de sécurité adaptées pour protéger les données sensibles et garantir la conformité aux réglementations en vigueur. En adoptant des pratiques de sécurité robustes, les entreprises peuvent bénéficier des avantages du cloud tout en minimisant les risques associés.</p>
       <p></p>   
-      </body>
+      
 
 <!-- Partie en bas -->
  <hr color="lightBlue" />
   </section>
   
+
+    <!-- Flux RSS -->
+    <section class="rss-section">
+        <p class="kicker">Flux RSS</p>
+        <h2>Actualités en direct sur le thème</h2>
+        <p class="rss-intro">Derniers articles du Monde Informatique sur la cybersécurité et le cloud, mis à jour automatiquement à chaque visite de la page.</p>
+
+        <div class="rss-tabs" role="tablist">
+            <button type="button" class="rss-tab active" role="tab" aria-selected="true"
+                    data-feed="https://www.lemondeinformatique.fr/flux/cybersecurite-conformite.xml"
+                    data-page="https://www.lemondeinformatique.fr/cybersecurite-conformite">🔐 Cybersécurité &amp; Conformité</button>
+            <button type="button" class="rss-tab" role="tab" aria-selected="false"
+                    data-feed="https://www.lemondeinformatique.fr/flux/infrastructure-cloud.xml"
+                    data-page="https://www.lemondeinformatique.fr/infrastructure-cloud">☁️ Infrastructure &amp; Cloud</button>
+        </div>
+
+        <div id="rss-list" class="rss-list" aria-live="polite"></div>
+
+        <p class="rss-source">
+            Source : <a id="rss-source-link" href="https://www.lemondeinformatique.fr/cybersecurite-conformite" target="_blank" rel="noopener noreferrer">Le Monde Informatique</a>
+            · <a id="rss-feed-link" href="https://www.lemondeinformatique.fr/flux/cybersecurite-conformite.xml" target="_blank" rel="noopener noreferrer">S'abonner au flux RSS</a>
+        </p>
+    </section>
+
+    </main>
+
     <!-- Pied de page -->
      
     <footer class="footer">
         <br>
         <p>© 2026 Victor - Portfolio</p>
     </footer>
+
+
+
+<script>
+(function () {
+    // Les flux RSS ne sont pas lisibles directement par le navigateur (CORS) :
+    // on passe par le convertisseur gratuit rss2json qui renvoie le flux en JSON.
+    var API = "https://api.rss2json.com/v1/api.json?rss_url=";
+    var MAX_ITEMS = 6;
+    var list = document.getElementById("rss-list");
+    var tabs = document.querySelectorAll(".rss-tab");
+    var sourceLink = document.getElementById("rss-source-link");
+    var feedLink = document.getElementById("rss-feed-link");
+    var cache = {};
+
+    // Retire le HTML éventuel d'un texte
+    function clean(html) {
+        var doc = new DOMParser().parseFromString(html || "", "text/html");
+        return (doc.body.textContent || "").replace(/\s+/g, " ").trim();
+    }
+
+    function formatDate(str) {
+        var d = new Date(String(str).replace(" ", "T") + "Z");
+        return isNaN(d) ? "" : d.toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" });
+    }
+
+    function showMessage(text, className) {
+        list.textContent = "";
+        var p = document.createElement("p");
+        p.className = className || "rss-message";
+        p.textContent = text;
+        list.appendChild(p);
+    }
+
+    function render(items) {
+        list.textContent = "";
+        if (!items.length) {
+            showMessage("Aucun article disponible pour le moment.");
+            return;
+        }
+        items.slice(0, MAX_ITEMS).forEach(function (item) {
+            var card = document.createElement("article");
+            card.className = "rss-item";
+
+            var date = formatDate(item.pubDate);
+            if (date) {
+                var badge = document.createElement("span");
+                badge.className = "rss-date";
+                badge.textContent = date;
+                card.appendChild(badge);
+            }
+
+            var title = document.createElement("a");
+            title.className = "rss-title";
+            title.textContent = clean(item.title);
+            if (/^https?:\/\//.test(item.link)) {
+                title.href = item.link;
+                title.target = "_blank";
+                title.rel = "noopener noreferrer";
+            }
+            card.appendChild(title);
+
+            var text = clean(item.description);
+            if (text) {
+                var excerpt = document.createElement("p");
+                excerpt.className = "rss-excerpt";
+                excerpt.textContent = text.length > 220 ? text.slice(0, 220).trim() + "…" : text;
+                card.appendChild(excerpt);
+            }
+            list.appendChild(card);
+        });
+    }
+
+    function load(feedUrl) {
+        if (cache[feedUrl]) { render(cache[feedUrl]); return; }
+        showMessage("Chargement des articles…", "rss-message rss-loading");
+        fetch(API + encodeURIComponent(feedUrl))
+            .then(function (r) { return r.json(); })
+            .then(function (data) {
+                if (data.status !== "ok") { throw new Error("flux indisponible"); }
+                cache[feedUrl] = data.items || [];
+                render(cache[feedUrl]);
+            })
+            .catch(function () {
+                showMessage("Impossible de charger le flux pour le moment. Utilisez le lien « Source » ci-dessous pour lire les articles directement.", "rss-message rss-error");
+            });
+    }
+
+    tabs.forEach(function (tab) {
+        tab.addEventListener("click", function () {
+            tabs.forEach(function (t) {
+                t.classList.remove("active");
+                t.setAttribute("aria-selected", "false");
+            });
+            tab.classList.add("active");
+            tab.setAttribute("aria-selected", "true");
+            sourceLink.href = tab.dataset.page;
+            feedLink.href = tab.dataset.feed;
+            load(tab.dataset.feed);
+        });
+    });
+
+    load(tabs[0].dataset.feed);
+})();
+</script>
 
 </body>
 </html>
