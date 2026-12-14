@@ -14,9 +14,10 @@
 
 <body>
     
-    <!-- Menu de navigation -->
+    <!-- Menu -->
 <header>
     <div class="header-left">
+             style="margin-left:25px;">
         <h1 style="margin:0;">PORTFOLIO</h1>
     </div>
 
@@ -27,6 +28,7 @@
         <a href="Projet.html"><b>Projet</b></a>
         <a href="Epreuve E5.html"><b>Epreuve E5</b></a>
         <a href="Veille technologique.html"><b>Veille</b></a>
+        <a href="Contact.html"><b>Contact</b></a>
         <a href="https://www.linkedin.com/in/vjgs/" class="linkedin-btn" target="_blank" rel="noopener noreferrer"> LinkedIn </a>
     </nav>
 </header>
@@ -36,54 +38,86 @@
  <main>
     <section class="home">
       <hr color="green" />
-      <div class="left-text">
-        <h1><u><p align="left">La sécurité du Cloud Computing</p></u></h1>
-      <h2><u><p align="left">A/ Introduction :</p></u></h2>
-      <p align="left">J'ai choisi cette thématique car le Cloud Computing est une technologie en plein émergence. De plus, cela touche à notre formation en BTS SIO en spécialité SISR dans lequel on va s'intéresser à la cybersécurité.  </p>
-      <p align="left">Le cloud est de plus en plus utilisé pour héberger des applications, stocker des données et déployer des infrastructures, aussi bien dans les grandes organisations que dans les PME.</p>
-      <p align="left">Cependant, cette migration vers des environnements distants soulève de nombreux risques de sécurité, comme la perte de données, les intrusions ou le non-respect du RGPD.</p>
-      <p align="left">Pour cela, je m’intéresse particulièrement à la gestion et à la sécurisation des infrastructures réseau et système.
-      <p></p>
-      <h2><u><p align="left">B/ Explication du sujet :</p></u></h2>
-      <p align="left">  Le Cloud Computing, ou informatique en nuage, désigne l'ensemble des services informatiques accessibles via Internet. Il permet de stocker, gérer et traiter des données à distance, offrant ainsi flexibilité et scalabilité aux entreprises.</p>
-      <p align="left">Cependant, cette technologie soulève des enjeux majeurs en matière de sécurité. Les données sensibles sont souvent hébergées sur des serveurs distants, ce qui les rend vulnérables aux cyberattaques. De plus, le non-respect des réglementations, comme le RGPD, peut entraîner des sanctions lourdes pour les entreprises.</p>
-      <p align="left">Il est donc crucial de mettre en place des mesures de sécurité robustes pour protéger les données et garantir la conformité aux normes en vigueur.</p>
-      <p></p>
-      <h2><u><p align="left">C/ Solutions pour sécuriser le Cloud Computing :</p></u></h2>
-      <p align="left">1. Chiffrement des données : Utiliser des algorithmes de chiffrement robustes pour protéger les données sensibles, qu'elles soient en transit ou au repos.</p>
-      <p align="left">2. Authentification multi-facteurs (MFA) : Mettre en place des mécanismes d'authentification renforcés pour accéder aux ressources cloud.</p>
-      <p align="left">3. Surveillance et détection des menaces : Utiliser des outils de surveillance en temps réel pour détecter les activités suspectes et réagir rapidement aux incidents de sécurité.</p>
-      <p></p>
-      <h2><u><p align="left">D/ Conclusion :</p></u></h2>
-      <p align="left">En conclusion, la sécurité du Cloud Computing est un enjeu majeur pour les entreprises qui souhaitent tirer parti de cette technologie. Il est essentiel de mettre en place des mesures de sécurité adaptées pour protéger les données sensibles et garantir la conformité aux réglementations en vigueur. En adoptant des pratiques de sécurité robustes, les entreprises peuvent bénéficier des avantages du cloud tout en minimisant les risques associés.</p>
-      <p></p>   
-      
 
-<!-- Partie en bas -->
- <hr color="lightBlue" />
-  </section>
-  
+      <p class="kicker">Veille technologique</p>
+      <h1>La virtualisation des PC avec le Cloud Gaming</h1>
+
+      <h2>A/ Introduction</h2>
+      <p>Le cloud gaming consiste à jouer à un jeu qui ne tourne pas sur son propre appareil, mais sur un ordinateur puissant situé dans un datacenter. Le joueur reçoit la vidéo du jeu par Internet et renvoie ses commandes (clavier, manette, souris). Un simple téléphone, une télévision ou un vieux PC peuvent ainsi afficher un jeu très gourmand.</p>
+      <p>Ce thème relève directement de ma spécialité SISR : le service repose sur des <b>serveurs</b>, de la <b>virtualisation</b> (une machine physique partagée entre plusieurs utilisateurs) et un <b>réseau</b> dont la qualité décide de l'expérience.</p>
+
+      <h2>B/ Explication du sujet</h2>
+      <h3>1. Comment ça fonctionne</h3>
+      <ul>
+        <li><b>Un PC virtuel dans un datacenter</b> : le jeu s'exécute sur un serveur équipé d'un processeur et d'une carte graphique puissants. Chaque joueur obtient une machine, ou une part de machine, qui lui est attribuée le temps de sa session.</li>
+        <li><b>La virtualisation</b> : un hyperviseur découpe le serveur en plusieurs machines virtuelles isolées, comme avec VMware ou Hyper-V que j'utilise dans mes projets. La carte graphique, elle aussi, peut être partagée ou attribuée à une machine virtuelle.</li>
+        <li><b>L'encodage vidéo</b> : l'image du jeu est compressée en flux vidéo en temps réel, envoyée au joueur, puis décodée sur son appareil.</li>
+        <li><b>Le retour des commandes</b> : chaque action du joueur remonte vers le serveur. Le délai total entre un clic et l'image correspondante s'appelle la latence « clic-to-pixel ».</li>
+      </ul>
+
+      <h3>2. Deux modèles de services</h3>
+      <ul>
+        <li><b>Le PC virtuel complet</b> (exemple : Shadow) : le client loue un PC Windows complet où il installe ce qu'il veut. C'est une approche proche d'un poste de travail virtuel (VDI) en entreprise.</li>
+        <li><b>Le streaming de jeux</b> (exemples : GeForce NOW de NVIDIA, Xbox Cloud Gaming) : le service fait tourner des jeux de sa bibliothèque, ou des jeux que le joueur possède déjà, sans lui louer un PC entier.</li>
+      </ul>
+
+      <h3>3. Exemple : GeForce NOW passe aux serveurs de classe RTX 5080</h3>
+      <p>En août 2025, NVIDIA a annoncé l'arrivée de l'architecture Blackwell sur GeForce NOW, avec un déploiement à partir de septembre. Le palier Ultimate utilise des serveurs de classe <b>RTX 5080</b> (processeurs AMD Zen 5, cartes réseau NVIDIA ConnectX-7). NVIDIA annonce du streaming jusqu'à 5K à 120 images par seconde avec la génération d'images par IA (DLSS 4), jusqu'à 360 images par seconde en 1080p, et une latence réseau inférieure à 30 ms pour la majorité des joueurs dans les régions couvertes. Plus de 2 300 jeux sont jouables, un chiffre qui doit dépasser 4 500 avec l'installation de jeux dans le cloud (« Install-to-Play »).</p>
+      <p>Un point intéressant du côté infrastructure : selon Tom's Hardware, chaque serveur Ultimate s'appuie sur un processeur Threadripper Pro qui alloue à chaque instance 8 cœurs et 16 threads. Le serveur est donc bien <b>partagé</b> entre plusieurs joueurs, comme une machine hôte l'est entre plusieurs machines virtuelles.</p>
+
+      <h3>4. Ce dont le service a besoin côté joueur</h3>
+      <ul>
+        <li>Une <b>connexion stable</b> : de l'ordre de 15 à 65 Mbit/s selon la résolution, en fibre ou en Ethernet de préférence, plutôt qu'en Wi-Fi saturé.</li>
+        <li>Une <b>latence faible</b> : elle dépend de la distance jusqu'au datacenter et de la qualité du réseau.</li>
+        <li>Un appareil capable de décoder la vidéo, ce qui est le cas de presque tous les écrans récents.</li>
+      </ul>
+
+      <h2>C/ Impacts</h2>
+      <ul>
+        <li><b>Accessibilité</b> : plus besoin d'acheter une carte graphique à plusieurs centaines d'euros. Un ordinateur modeste, une tablette ou une télévision suffisent, ce qui élargit le public.</li>
+        <li><b>Économique</b> : le joueur remplace un gros achat de matériel par un abonnement, et le matériel du fournisseur est mutualisé entre de nombreux utilisateurs. Sur le long terme, l'abonnement peut revenir plus cher que l'achat d'un PC.</li>
+        <li><b>Dépendance au réseau</b> : sans bonne connexion, l'expérience se dégrade (image pixelisée, retard des commandes). Les jeux d'action et de compétition y sont les plus sensibles.</li>
+        <li><b>Limites des services</b> : jeux non disponibles, accès parfois limité en heures ou en durée de session selon l'offre, et certains jeux avec anti-triche incompatibles avec des machines virtuelles.</li>
+        <li><b>Données personnelles</b> : le joueur confie ses comptes, ses sauvegardes et ses habitudes de jeu à un prestataire. Cela impose une authentification forte, le chiffrement des échanges et le respect du RGPD.</li>
+        <li><b>Environnement</b> : mutualiser les machines peut réduire le matériel produit, mais les datacenters consomment beaucoup d'énergie et d'eau.</li>
+        <li><b>Écosystème des jeux vidéo</b> : le cloud gaming s'ajoute à l'émulation et à l'IA pour faire évoluer la façon de jouer sans dépendre du matériel local.</li>
+      </ul>
+
+      <h2>D/ Conclusion</h2>
+      <p>Le cloud gaming applique à une machine de jeu ce que la virtualisation fait déjà pour les serveurs et les postes de travail en entreprise : mutualiser du matériel puissant et le rendre accessible à distance. Le gain est la facilité d'accès, la contrainte est la qualité du réseau et la dépendance au prestataire. Pour un technicien SISR, c'est un cas concret qui réunit hyperviseur, ressources partagées, supervision, réseau et sécurité des comptes.</p>
+
+      <h2>E/ Sources</h2>
+      <ul class="sources">
+        <li>NVIDIA, « NVIDIA Blackwell Architecture Comes to GeForce NOW », 18 août 2025 (nvidianews.nvidia.com)</li>
+        <li>Tom's Hardware, « Nvidia's GeForce Now gets an RTX 5080 upgrade » (tomshardware.com)</li>
+        <li>Clubic, « Blackwell arrive sur GeForce NOW : plus de jeux et moins de latence pour le même prix » (clubic.com)</li>
+        <li>Tech Insider, « Shadow PC vs GeForce NOW » (tech-insider.org), pour la comparaison PC virtuel et streaming de jeux</li>
+        <li>Korben, « Shadow PC : en route vers une génération de cloud gamers ? » (korben.info)</li>
+      </ul>
+
+      <hr color="lightBlue" />
+    </section>
 
     <!-- Flux RSS -->
     <section class="rss-section">
         <p class="kicker">Flux RSS</p>
         <h2>Actualités en direct sur le thème</h2>
-        <p class="rss-intro">Derniers articles du Monde Informatique sur la cybersécurité et le cloud, mis à jour automatiquement à chaque visite de la page.</p>
+        <p class="rss-intro">Derniers articles sur le cloud gaming et l'actualité tech, mis à jour automatiquement à chaque visite de la page.</p>
 
         <div class="rss-tabs" role="tablist">
             <button type="button" class="rss-tab active" role="tab" aria-selected="true"
-                    data-feed="https://www.lemondeinformatique.fr/flux/cybersecurite-conformite.xml"
-                    data-page="https://www.lemondeinformatique.fr/cybersecurite-conformite">🔐 Cybersécurité &amp; Conformité</button>
+                    data-feed="https://blogs.nvidia.com/feed/"
+                    data-page="https://blogs.nvidia.com/">☁️ NVIDIA (GeForce NOW, cloud gaming)</button>
             <button type="button" class="rss-tab" role="tab" aria-selected="false"
-                    data-feed="https://www.lemondeinformatique.fr/flux/infrastructure-cloud.xml"
-                    data-page="https://www.lemondeinformatique.fr/infrastructure-cloud">☁️ Infrastructure &amp; Cloud</button>
+                    data-feed="https://korben.info/feedfull"
+                    data-page="https://korben.info/">💻 Korben (actu tech)</button>
         </div>
 
         <div id="rss-list" class="rss-list" aria-live="polite"></div>
 
         <p class="rss-source">
-            Source : <a id="rss-source-link" href="https://www.lemondeinformatique.fr/cybersecurite-conformite" target="_blank" rel="noopener noreferrer">Le Monde Informatique</a>
-            · <a id="rss-feed-link" href="https://www.lemondeinformatique.fr/flux/cybersecurite-conformite.xml" target="_blank" rel="noopener noreferrer">S'abonner au flux RSS</a>
+            Source : <a id="rss-source-link" href="https://blogs.nvidia.com/" target="_blank" rel="noopener noreferrer">NVIDIA</a>
+            · <a id="rss-feed-link" href="https://blogs.nvidia.com/feed/" target="_blank" rel="noopener noreferrer">S'abonner au flux RSS</a>
         </p>
     </section>
 
