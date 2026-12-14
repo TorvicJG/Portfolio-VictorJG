@@ -42,13 +42,13 @@
 
       <h2>A/ Introduction</h2>
       <p>Le cloud gaming consiste à jouer à un jeu qui ne tourne pas sur son propre appareil, mais sur un ordinateur puissant situé dans un datacenter. Le joueur reçoit la vidéo du jeu par Internet et renvoie ses commandes (clavier, manette, souris). Un simple téléphone, une télévision ou un vieux PC peuvent ainsi afficher un jeu très gourmand.</p>
-      <p>Ce thème relève directement de ma spécialité SISR : le service repose sur des <b>serveurs</b>, de la <b>virtualisation</b> (une machine physique partagée entre plusieurs utilisateurs) et un <b>réseau</b> dont la qualité décide de l'expérience.</p>
+      <p>Le service repose sur des serveurs, de la virtualisation (une machine physique partagée entre plusieurs utilisateurs) et un réseau dont la qualité décide de l'expérience.</p>
 
       <h2>B/ Explication du sujet</h2>
       <h3>1. Comment ça fonctionne</h3>
       <ul>
         <li><b>Un PC virtuel dans un datacenter</b> : le jeu s'exécute sur un serveur équipé d'un processeur et d'une carte graphique puissants. Chaque joueur obtient une machine, ou une part de machine, qui lui est attribuée le temps de sa session.</li>
-        <li><b>La virtualisation</b> : un hyperviseur découpe le serveur en plusieurs machines virtuelles isolées, comme avec VMware ou Hyper-V que j'utilise dans mes projets. La carte graphique, elle aussi, peut être partagée ou attribuée à une machine virtuelle.</li>
+        <li><b>La virtualisation</b> : un hyperviseur découpe le serveur en plusieurs machines virtuelles isolées, comme avec VMware. La carte graphique, elle aussi, peut être partagée ou attribuée à une machine virtuelle.</li>
         <li><b>L'encodage vidéo</b> : l'image du jeu est compressée en flux vidéo en temps réel, envoyée au joueur, puis décodée sur son appareil.</li>
         <li><b>Le retour des commandes</b> : chaque action du joueur remonte vers le serveur. Le délai total entre un clic et l'image correspondante s'appelle la latence « clic-to-pixel ».</li>
       </ul>
@@ -59,11 +59,7 @@
         <li><b>Le streaming de jeux</b> (exemples : GeForce NOW de NVIDIA, Xbox Cloud Gaming) : le service fait tourner des jeux de sa bibliothèque, ou des jeux que le joueur possède déjà, sans lui louer un PC entier.</li>
       </ul>
 
-      <h3>3. Exemple : GeForce NOW passe aux serveurs de classe RTX 5080</h3>
-      <p>En août 2025, NVIDIA a annoncé l'arrivée de l'architecture Blackwell sur GeForce NOW, avec un déploiement à partir de septembre. Le palier Ultimate utilise des serveurs de classe <b>RTX 5080</b> (processeurs AMD Zen 5, cartes réseau NVIDIA ConnectX-7). NVIDIA annonce du streaming jusqu'à 5K à 120 images par seconde avec la génération d'images par IA (DLSS 4), jusqu'à 360 images par seconde en 1080p, et une latence réseau inférieure à 30 ms pour la majorité des joueurs dans les régions couvertes. Plus de 2 300 jeux sont jouables, un chiffre qui doit dépasser 4 500 avec l'installation de jeux dans le cloud (« Install-to-Play »).</p>
-      <p>Un point intéressant du côté infrastructure : selon Tom's Hardware, chaque serveur Ultimate s'appuie sur un processeur Threadripper Pro qui alloue à chaque instance 8 cœurs et 16 threads. Le serveur est donc bien <b>partagé</b> entre plusieurs joueurs, comme une machine hôte l'est entre plusieurs machines virtuelles.</p>
-
-      <h3>4. Ce dont le service a besoin côté joueur</h3>
+      <h3>3. Ce dont le service a besoin côté joueur</h3>
       <ul>
         <li>Une <b>connexion stable</b> : de l'ordre de 15 à 65 Mbit/s selon la résolution, en fibre ou en Ethernet de préférence, plutôt qu'en Wi-Fi saturé.</li>
         <li>Une <b>latence faible</b> : elle dépend de la distance jusqu'au datacenter et de la qualité du réseau.</li>
@@ -165,8 +161,6 @@
 
 <script>
 (function () {
-    // Les flux RSS ne sont pas lisibles directement par le navigateur (CORS) :
-    // on passe par le convertisseur gratuit rss2json qui renvoie le flux en JSON.
     var API = "https://api.rss2json.com/v1/api.json?rss_url=";
     var MAX_ITEMS = 6;
     var list = document.getElementById("rss-list");
